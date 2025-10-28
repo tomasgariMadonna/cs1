@@ -1,0 +1,16 @@
+A.  A definite loop is one where the number of iterations is predetermined before the loop begins.
+    This means you know exactly how many times the loop will run.
+    An indefinite loop continues to execute until a specific condition is met, which might not be known beforehand. 
+    The number of iterations depends on user input, data values, or events that occur during the program’s execution.
+B.  A for loop is generally used when the number of repetitions is known in advance. 
+    It includes an initialization, a condition, and an update step all in one line, making it concise and easy to control.
+    a while loop is used when the number of repetitions is not predetermined. 
+    It continues to execute as long as a specified condition remains true.
+C.  An interactive loop is a type of loop that continues running based on the user’s direct input. 
+    After each iteration, the program asks the user whether they want to continue or stop.
+    A sentinel loop, on the other hand, continues until a special value, called a sentinel, is entered.
+    The sentinel is a predefined value that signals the end of the data or input
+D.  A sentinel loop, on the other hand, continues until a special value, called a sentinel, is entered.
+    The sentinel is a predefined value that signals the end of the data or input.
+    An end-of-file (EOF) loop, on the other hand, continues reading data from a file or data stream until it reaches the end of the file. 
+    There is no explicit sentinel value in the data; the loop automatically stops when there’s nothing left to read.

@@ -1,0 +1,42 @@
+a.
+p	q	p and q	    not (p and q)
+T	T	    T	            F
+T	F	    F	            T
+F	T	    F	            T
+F	F	    F	            T
+
+b.
+p	q	not p	(not p) and q
+T	T	  F	        F
+T	F	  F	        F
+F	T	  T	        T
+F	F	  T	        F
+
+c.
+p	q	not p	not q	(not p) or (not q)
+T	T	  F	      F	            F
+T	F	  F	      T	            T
+F	T	  T	      F	            T
+F	F	  T	      T	            T
+
+d.
+p	q	r	p and q	   (p and q) or r
+T	T	T	  T	            T
+T	T	F	  T	            T
+T	F	T	  F	            T
+T	F	F	  F	            F
+F	T	T	  F	            T
+F	T	F	  F	            F
+F	F	T	  F	            T
+F	F	F	  F	            F
+
+e.
+p	q	r	  p or r  q or r	(p or r) and (q or r)
+T	T	T	    T	    T	              T
+T	T	F	    T	    T	              T
+T	F	T	    T	    T	              T
+T	F	F	    T	    F	              F
+F	T	T	    T	    T	              T
+F	T	F	    F	    T	              F
+F	F	T	    T	    T	              T
+F	F	F	    F	    F	              F
